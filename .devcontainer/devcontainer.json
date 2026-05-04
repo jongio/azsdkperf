@@ -11,7 +11,7 @@
 		"ghcr.io/devcontainers/features/powershell:1": {},
 		// Python feature provides python3 and pip3 pre-installed and available on the PATH
 		"ghcr.io/devcontainers/features/python:1": {},
-		"ghcr.io/devcontainers/features/node:1": {},
+		"ghcr.io/devcontainers/features/node:2": {},
 		"ghcr.io/devcontainers/features/java:1": {},
 		"ghcr.io/devcontainers-extra/features/maven-sdkman:2": {}
 	},
